@@ -1,0 +1,12 @@
+body{
+    font-family: Arial, sans-serif;
+    background-color: #b88787;
+    margin: 0;
+    padding: 0;
+
+}
+.center {
+    text-align: center;
+    color: #333;
+    margin-top: 20px;
+}

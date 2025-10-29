@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <title>Day 1</title>
+</head>
+<body>
+    <h1 id="heading" class="center">Simple calculator using vanillaJS</h1>
+    <div id="userInput" class="center">
+        <input type="number" id="num1" placeholder="Enter 1st number">
+        <input type="number" id="num2" placeholder="Enter 2nd number">
+    </div>
+    <div id="functions" class="center">
+        <button onclick="add()"><i class="fa-solid fa-plus"></i> Add</button>
+        <button onclick="subtract()"><i class="fa-solid fa-minus"></i> Subtract</button>
+        <button onclick="multiply()"><i class="fa-solid fa-xmark"></i> Multiply</button>
+        <button onclick="divide()"><i class="fa-solid fa-divide"></i> Divide</button>
+    </div>
+    
+    <div id="outcome" class="center">
+        <h2> Result : <span id="result">0</span></h2>
+        <div id="history">
+            <h3>Calculation History:</h3>
+            <ul id="historyList"></ul>
+        </div>
+    </div>
+
+<button id="clear" class="center" onclick="clearHistory()">Clear History</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
